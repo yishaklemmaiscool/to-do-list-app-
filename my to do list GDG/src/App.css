@@ -1,0 +1,79 @@
+body {
+  background: #222;
+  color: #eee;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+#root, .container {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #333;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0004;
+  text-align: center;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.input-row input {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background: #222;
+  color: #eee;
+}
+.input-row button {
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  border: none;
+  background: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.input-row button:hover {
+  background: #388e3c;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+.task-list li {
+  background: #222;
+  margin-bottom: 0.5rem;
+  padding: 0.7rem 1rem;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #eee;
+}
+.task-list .remove {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: background 0.2s;
+}
+.task-list .remove:hover {
+  background: #b71c1c;
+}
+
+.instructions {
+  font-size: 0.95rem;
+  color: #bbb;
+  margin-top: 2rem;
+}
+  color: #888;
+}
